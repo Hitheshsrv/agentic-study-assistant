@@ -1,0 +1,13 @@
+# Backend
+__pycache__/
+*.pyc
+.venv/
+.env
+qdrant_storage/
+uploads/
+
+# Frontend
+node_modules/
+.next/
+.env.local
+!.env.local.example

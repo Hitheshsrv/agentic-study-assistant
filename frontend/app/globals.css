@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Source Serif 4", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: #0b0e14;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(95, 212, 196, 0.06), transparent),
+    repeating-linear-gradient(
+      180deg,
+      transparent,
+      transparent 27px,
+      rgba(184, 190, 206, 0.035) 28px
+    );
+  color: #edeff4;
+}
+
+/* Ruled-notebook scrollbar, quiet and thin */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #262e42;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4460;
+}
+
+/* Visible keyboard focus everywhere, no exceptions */
+:focus-visible {
+  outline: 2px solid #5fd4c4;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Markdown body copy inside assistant messages */
+.prose-study {
+  line-height: 1.65;
+}
+.prose-study p {
+  margin: 0 0 0.75em 0;
+}
+.prose-study p:last-child {
+  margin-bottom: 0;
+}
+.prose-study code {
+  background: #1b2130;
+  border: 1px solid #262e42;
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-size: 0.875em;
+}
+.prose-study pre {
+  background: #12161f;
+  border: 1px solid #262e42;
+  border-radius: 10px;
+  padding: 12px 14px;
+  overflow-x: auto;
+}
+.prose-study pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.prose-study ul,
+.prose-study ol {
+  margin: 0 0 0.75em 0;
+  padding-left: 1.4em;
+}
+.prose-study a {
+  color: #5fd4c4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
